@@ -12,7 +12,7 @@ cask "keybox" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "KeyBox.app"
   binary "#{appdir}/KeyBox.app/Contents/MacOS/kb"
