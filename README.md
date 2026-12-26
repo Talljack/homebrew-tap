@@ -32,7 +32,7 @@ npx skills add Talljack/keybox-mcp
 
 | Cask | Version | Description | Links |
 | :--- | :--- | :--- | :--- |
-| [`keybox`](./Casks/keybox.rb) | `0.5.2` | Local-first macOS vault for passwords, 2FA TOTP, bank cards, and zero-plaintext AI Agent secrets (`KeyBox.app` + `kb` CLI) | [Docs & Releases](https://github.com/Talljack/keybox-mcp) · [Website](https://www.talljack.me/keybox) |
+| [`keybox`](./Casks/keybox.rb) | `0.6.0` | Local-first macOS vault for passwords, 2FA TOTP, bank cards, and zero-plaintext AI Agent secrets (`KeyBox.app` + `kb` CLI) | [Docs & Releases](https://github.com/Talljack/keybox-mcp) · [Website](https://www.talljack.me/keybox) |
 
 ## Updating & Uninstalling
 

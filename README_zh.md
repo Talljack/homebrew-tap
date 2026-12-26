@@ -32,7 +32,7 @@ npx skills add Talljack/keybox-mcp
 
 | Cask 名称 | 当前版本 | 功能简介 | 相关链接 |
 | :--- | :--- | :--- | :--- |
-| [`keybox`](./Casks/keybox.rb) | `0.5.2` | 本地优先的密码、2FA 验证器、银行卡与 AI Agent 零明文密钥保险库（含 `KeyBox.app` + `kb` CLI） | [文档与发布页](https://github.com/Talljack/keybox-mcp) · [产品官网](https://www.talljack.me/keybox) |
+| [`keybox`](./Casks/keybox.rb) | `0.6.0` | 本地优先的密码、2FA 验证器、银行卡与 AI Agent 零明文密钥保险库（含 `KeyBox.app` + `kb` CLI） | [文档与发布页](https://github.com/Talljack/keybox-mcp) · [产品官网](https://www.talljack.me/keybox) |
 
 ## 更新与卸载
 
