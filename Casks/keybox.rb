@@ -1,6 +1,6 @@
 cask "keybox" do
-  version "0.6.0"
-  sha256 "19b148443ab7d3769e2d86ac345430c7178a3006d74fb6e9c20093d8c38a46e3"
+  version "0.7.0"
+  sha256 "a7773dc0cecc375e32c65003bf84c502c550c446417172ff3a22cd33c14e78d5"
 
   url "https://github.com/Talljack/keybox-mcp/releases/download/v#{version}/KeyBox-#{version}-macOS.dmg"
   name "KeyBox"
